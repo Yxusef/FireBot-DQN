@@ -1,0 +1,40 @@
+{
+  "device": "cpu",
+  "episodes": 50,
+  "stage": 1,
+  "steps": 3484,
+  "updates": 372,
+  "syncs": 3,
+  "replay": 3484,
+  "epsilon": 0.966902,
+  "seconds": 4.070370299999922,
+  "session_steps": 3484,
+  "session_updates": 372,
+  "steps_s": 855.9417800390462,
+  "peak_mib": 264.88671875,
+  "weight_delta_l2": 3.7258288860321045,
+  "finite": true,
+  "best": [
+    1,
+    0.0,
+    -150
+  ],
+  "config": {
+    "seed": 42,
+    "lr": 0.0005,
+    "gamma": 0.99,
+    "epsilon_start": 1.0,
+    "epsilon_min": 0.05,
+    "decay": 100000,
+    "batch": 64,
+    "capacity": 50000,
+    "warmup": 2000,
+    "frequency": 4,
+    "sync": 1000,
+    "clip": 10.0,
+    "validate_every": 100,
+    "validation_size": 40,
+    "save_every": 50,
+    "rehearsal": 0.1
+  }
+}
